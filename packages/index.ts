@@ -6,7 +6,9 @@ import "./styles/index.scss"; // 导入全局样式
 import version from'./version'; // 导入版本信息
 
 const __VERSION_INFO__ = version;
-window.__VERSION_INFO__ = __VERSION_INFO__;
+if (typeof window !== "undefined") {
+  window.__VERSION_INFO__ = __VERSION_INFO__;
+}
 export { __VERSION_INFO__ };
 
 // 所有已内部实现的组件数据
