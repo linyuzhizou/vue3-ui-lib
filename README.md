@@ -1,4 +1,8 @@
-# 修改命名空间
+# zyy-ui
+
+[📖 在线文档 / 预览](https://linyuzhizou.github.io/vue3-ui-lib/)
+
+## 修改命名空间
 通过执行补丁npx patch-package element-plus，方可修改element-plus的命名空间。
 1、node_modules/element-plus/es/hooks/use-namespace/index.mjs
 -const defaultNamespace = "el";

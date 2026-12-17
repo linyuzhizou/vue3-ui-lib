@@ -12,6 +12,9 @@ import UnoCSS from 'unocss/vite'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
+  // GitHub Pages 项目站点部署在 https://linyuzhizou.github.io/vue3-ui-lib/
+  base: '/vue3-ui-lib/',
+  ignoreDeadLinks: true,
   title: "zyy-ui " + version.baseVersion,
   description: "UI组件库",
   themeConfig: {
