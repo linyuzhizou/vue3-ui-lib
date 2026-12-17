@@ -1,0 +1,99 @@
+/**
+ * 自定义 Element Plus 样式变量文件
+ * 覆盖核心 CSS 变量，统一品牌视觉风格
+ */
+:root {
+  /* ===================== 一、色彩体系（核心） ===================== */
+  /* 1. 品牌主色及衍生色阶（hover/active 状态依赖） */
+  --y-color-primary: #3465ff; /* 主色 */
+  --y-color-primary-light-3: #5982ff; /* 主色浅3度（hover态） */
+  --y-color-primary-light-5: #7c9cff; /* 主色浅5度（轻悬浮） */
+  --y-color-primary-light-7: #9fb6ff; /* 主色浅7度（弱交互） */
+  --y-color-primary-light-8: #b1c4ff; /* 主色浅8度（辅助背景） */
+  --y-color-primary-light-9: #d4e0ff; /* 主色浅9度（极轻背景） */
+  --y-color-primary-dark-2: #2854e0; /* 主色深2度（active态） */
+
+  /* 2. 功能色及衍生色阶（操作反馈） */
+  --y-color-success: #02bf0f; /* 成功色 */
+  --y-color-success-light-3: #2cd338;
+  --y-color-success-light-5: #54e05d;
+  --y-color-success-light-7: #7bed83;
+  --y-color-success-dark-2: #029c0c;
+
+  --y-color-warning: #ff952c; /* 警告色 */
+  --y-color-warning-light-3: #ffa855;
+  --y-color-warning-light-5: #ffba7d;
+  --y-color-warning-light-7: #ffcca6;
+  --y-color-warning-dark-2: #e68625;
+
+  --y-color-danger: #ff5252; /* 危险色 */
+  --y-color-danger-light-3: #ff7070;
+  --y-color-danger-light-5: #ff8e8e;
+  --y-color-danger-light-7: #ffacac;
+  --y-color-danger-dark-2: #e64747;
+
+  --y-color-info: #c3c7cf; /* 信息色 */
+  --y-color-info-light-3: #ced2d9;
+  --y-color-info-light-5: #d9dce2;
+  --y-color-info-light-7: #e4e7eb;
+  --y-color-info-dark-2: #b0b4bc;
+
+  /* 3. 中性色（文本/背景/边框，保证阅读层级） */
+  /* 文字类（对应表格文字项） */
+  --y-text-color-primary: #333333; /* 主要文字 */
+  --y-text-color-regular: #555555; /* 常规文字 */
+  --y-text-color-secondary: #909399; /* 次要文字 */
+  --y-text-color-placeholder: #C0C4CC; /* 占位文字 */
+  --y-text-color-disabled: #C0C4CC; /* 占位文字复用为禁用文字色） */
+
+  /* 描边/边框类（对应表格描边项） */
+  --y-border-color-base: #D8DCE6; /* 默认描边 */
+  --y-border-color-light: #C4C7CF; /* 悬浮描边 */
+  --y-border-color-extra-light: #E8EAEE; /* 禁用描边 */
+
+  /* 背景类（对应表格背景项） */
+  --y-bg-color-page: #F5F7FA; /* 内容背景 */
+  --y-bg-color-component: #FFFFFF; /* 组件默认背景 */
+  --y-bg-color-hover: #F4F7FB; /* 斑马纹色（复用为悬浮背景） */
+  --y-bg-color-active: #ECEEF2; /* 不可点击色（复用为激活背景） */
+  --y-bg-color-disabled: #ECEEF2; /* 不可点击色（复用为禁用背景） */
+
+  /* 弹窗蒙版（对应表格弹窗蒙版） */
+  --y-mask-color: rgba(0, 0, 0, 0.6); /* #000000 60% */
+
+
+  /* ===================== 二、字体体系 ===================== */
+  --y-font-family: "Microsoft YaHei", "微软雅黑", sans-serif;  /* 全局字体族 */
+  --y-font-size-extra-large: 20px; /* 主左上角系统名称 */
+  --y-font-size-large: 18px; /* 二级标题 */
+  --y-font-size-base: 14px; /* 正文/菜单/表头/按钮 */
+  --y-font-size-small: 12px; /* 辅助文字/非重要信息 */
+
+  /* ===================== 三、圆角体系（风格调性） ===================== */
+//   --y-border-radius-base: 6px; /* 基础圆角（按钮/输入框） */
+//   --y-border-radius-small: 4px; /* 小圆角（标签/开关） */
+
+  /* ===================== 四、边框/阴影/过渡 ===================== */
+//   --y-border-width: 1px; /* 通用边框宽度 */
+//   --y-border-style: solid; /* 边框样式 */
+
+//   --y-box-shadow-base: 0 2px 12px 0 rgba(0, 0, 0, 0.06); /* 基础阴影 */
+//   --y-box-shadow-light: 0 2px 8px 0 rgba(0, 0, 0, 0.04); /* 轻阴影 */
+//   --y-box-shadow-dark: 0 4px 16px 0 rgba(0, 0, 0, 0.1); /* 重阴影 */
+
+//   --y-transition-duration-base: 0.3s; /* 基础过渡时长 */
+//   --y-transition-duration-fast: 0.2s; /* 快速过渡时长 */
+//   --y-transition-timing-function-ease-in-out: cubic-bezier(0.645, 0.045, 0.355, 1); /* 过渡曲线 */
+
+  /* ===================== 五、通用组件尺寸 ===================== */
+  --y-component-size-large: 36px; /* 大尺寸组件（按钮/输入框） */
+  --y-component-size: 30px; /* 中尺寸（默认） */
+  --y-component-size-small: 26px; /* 小尺寸 */
+
+  /* ===================== 六、禁用态统一样式 ===================== */
+  --y-disabled-text-color: #C0C4CC;
+  --y-disabled-bg-color: #ECEEF2;
+  --y-disabled-border-color: #E8EAEE;
+}
+
+@import './reset.scss';

@@ -1,0 +1,33 @@
+diff --git a/node_modules/element-plus/es/hooks/use-namespace/index.d.ts b/node_modules/element-plus/es/hooks/use-namespace/index.d.ts
+index ad8d13d..5f12570 100644
+--- a/node_modules/element-plus/es/hooks/use-namespace/index.d.ts
++++ b/node_modules/element-plus/es/hooks/use-namespace/index.d.ts
+@@ -1,5 +1,5 @@
+ import type { InjectionKey, Ref } from 'vue';
+-export declare const defaultNamespace = "el";
++export declare const defaultNamespace = "y";
+ export declare const namespaceContextKey: InjectionKey<Ref<string | undefined>>;
+ export declare const useGetDerivedNamespace: (namespaceOverrides?: Ref<string | undefined>) => import("vue").ComputedRef<string>;
+ export declare const useNamespace: (block: string, namespaceOverrides?: Ref<string | undefined>) => {
+diff --git a/node_modules/element-plus/es/hooks/use-namespace/index.mjs b/node_modules/element-plus/es/hooks/use-namespace/index.mjs
+index 2d5f0dd..4aa3c09 100644
+--- a/node_modules/element-plus/es/hooks/use-namespace/index.mjs
++++ b/node_modules/element-plus/es/hooks/use-namespace/index.mjs
+@@ -1,6 +1,6 @@
+ import { getCurrentInstance, inject, ref, computed, unref } from 'vue';
+ 
+-const defaultNamespace = "el";
++const defaultNamespace = "y";
+ const statePrefix = "is-";
+ const _bem = (namespace, block, blockSuffix, element, modifier) => {
+   let cls = `${namespace}-${block}`;
+diff --git a/node_modules/element-plus/theme-chalk/src/mixins/config.scss b/node_modules/element-plus/theme-chalk/src/mixins/config.scss
+index 954f652..27c4d5c 100644
+--- a/node_modules/element-plus/theme-chalk/src/mixins/config.scss
++++ b/node_modules/element-plus/theme-chalk/src/mixins/config.scss
+@@ -1,4 +1,4 @@
+-$namespace: 'el' !default;
++$namespace: 'y' !default;
+ $common-separator: '-' !default;
+ $element-separator: '__' !default;
+ $modifier-separator: '--' !default;

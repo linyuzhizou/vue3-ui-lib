@@ -1,0 +1,47 @@
+:root {
+    --vp-layout-max-width: 1800px;
+    .VPDoc.has-aside .content-container {
+        max-width: unset;
+    }
+}
+
+//========Reset table styles for documentation=======================
+.vp-doc table {
+  display: block;
+  border-collapse: collapse;
+//   margin: 20px 0;
+  margin: 0px 0;
+  overflow-x: auto;
+}
+
+.vp-doc tr {
+//   background-color: var(--vp-c-bg);
+  background-color: unset;
+  border-top: 1px solid var(--vp-c-divider);
+  transition: background-color 0.5s;
+}
+
+.vp-doc tr:nth-child(2n) {
+//   background-color: var(--vp-c-bg-soft);
+  background-color: var(--y-table-tr-bg-color);
+}
+
+.vp-doc th,
+.vp-doc td {
+//   border: 1px solid var(--vp-c-divider);
+  border: none;
+  padding: 8px 16px;
+}
+
+.vp-doc th {
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+//   background-color: var(--vp-c-bg-soft);
+  background-color: unset;
+}
+
+.vp-doc td {
+  font-size: 14px;
+}

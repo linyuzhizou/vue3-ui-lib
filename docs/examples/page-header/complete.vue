@@ -1,0 +1,62 @@
+<template>
+  <div aria-label="A complete example of page header">
+    <y-page-header @back="onBack">
+      <template #breadcrumb>
+        <y-breadcrumb separator="/">
+          <y-breadcrumb-item :to="{ path: './page-header.html' }">
+            homepage
+          </y-breadcrumb-item>
+          <y-breadcrumb-item>
+            <a href="./page-header.html">route 1</a>
+          </y-breadcrumb-item>
+          <y-breadcrumb-item>route 2</y-breadcrumb-item>
+        </y-breadcrumb>
+      </template>
+      <template #content>
+        <div class="flex items-center">
+          <y-avatar class="mr-3" :size="32" src="https://cube.elemecdn.com/0/88/03b0d39583f48206768a7534e55bcpng.png" />
+          <span class="text-large font-600 mr-3"> Title </span>
+          <span class="text-sm mr-2" style="color: var(--y-text-color-regular)">
+            Sub title
+          </span>
+          <y-tag>Default</y-tag>
+        </div>
+      </template>
+      <template #extra>
+        <div class="flex items-center">
+          <y-button>Print</y-button>
+          <y-button type="primary" class="ml-2">Edit</y-button>
+        </div>
+      </template>
+
+      <y-descriptions :column="3" size="small" class="mt-4">
+        <y-descriptions-item label="Username">
+          kooriookami
+        </y-descriptions-item>
+        <y-descriptions-item label="Telephone">
+          18100000000
+        </y-descriptions-item>
+        <y-descriptions-item label="Place">Suzhou</y-descriptions-item>
+        <y-descriptions-item label="Remarks">
+          <y-tag size="small">School</y-tag>
+        </y-descriptions-item>
+        <y-descriptions-item label="Address">
+          No.1188, Wuzhong Avenue, Wuzhong District, Suzhou, Jiangsu Province
+        </y-descriptions-item>
+      </y-descriptions>
+      <p class="mt-4 text-sm">
+        Element Plus team uses <b>weekly</b> release strategy under normal
+        circumstance, but critical bug fixes would require hotfix so the actual
+        release number <b>could be</b> more than 1 per week.
+      </p>
+    </y-page-header>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { ElNotification as notify } from 'element-plus'
+
+const onBack = () => {
+  notify('Back')
+}
+</script>

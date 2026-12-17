@@ -1,0 +1,26 @@
+<template>
+  <y-anchor :offset="70">
+    <y-anchor-link :href="`#basic-usage`">
+      basic-usage
+    </y-anchor-link>
+    <y-anchor-link :href="`#horizontal-mode`">
+      horizontal-mode
+    </y-anchor-link>
+    <y-anchor-link :href="`#scroll-container`">
+      Scroll Container
+    </y-anchor-link>
+    <y-anchor-link :href="`#anchor-api`">
+      Anchor API
+      <template #sub-link>
+        <y-anchor-link :href="`#anchor-attributes`">
+          Anchor Attributes
+        </y-anchor-link>
+        <y-anchor-link :href="`#anchor-events`">
+          Anchor Events
+        </y-anchor-link>
+      </template>
+    </y-anchor-link>
+  </y-anchor>
+</template>
+
+
